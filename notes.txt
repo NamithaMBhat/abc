@@ -1,1 +1,3 @@
-
+go to github - create a repo named abc
+copy the url and clone that repo in git bash
+in git bash create a file in the main branch
